@@ -1,0 +1,109 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "RelationOptions": [
+      {
+        "name": "Hof",
+        "code": "HOF",
+        "i18nKey":"HOF",
+        "active": true
+      
+      },
+      {
+      "name": "Spouse",
+      "code": "SPOUSE",
+      "i18nKey": "RELATION_SPOUSE",
+      "active": true
+    },
+    {
+      "name": "Son",
+      "code": "SON",
+      "i18nKey": "RELATION_SON",
+      "active": true
+    },
+    {
+      "name": "Daughter",
+      "code": "DAUGHTER",
+      "i18nKey": "RELATION_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Father",
+      "code": "FATHER",
+      "i18nKey": "RELATION_FATHER",
+      "active": true
+    },
+    {
+      "name": "Mother",
+      "code": "MOTHER",
+      "i18nKey": "RELATION_MOTHER",
+      "active": true
+    },
+    {
+      "name": "Brother",
+      "code": "BROTHER",
+      "i18nKey": "RELATION_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Dependent",
+      "code": "DEPENDENT",
+      "i18nKey": "RELATION_DEPENDENT",
+      "active": true
+    },
+    {
+      "name": "Sister",
+      "code": "SISTER",
+      "i18nKey": "RELATION_SISTER",
+      "active": true
+    },
+    {
+      "name": "Guardian",
+      "code": "GUARDIAN",
+      "i18nKey": "RELATION_GUARDIAN",
+      "active": true
+    },
+    {
+      "name": "Son In Law",
+      "code": "SON IN LAW",
+      "i18nKey": "RELATION_SON_IN_LAW",
+      "active": true
+    },
+    {
+      "name": "Daughter In Law",
+      "code": "DAUGHTER IN LAW",
+      "i18nKey": "RELATION_DAUGHTERINLAW",
+      "active": true
+    },
+    {
+      "name": "Grandson",
+      "code": "GRANDSON",
+      "i18nKey": "RELATION_GRAND_SON",
+      "active": true
+    },
+    {
+      "name": "Granddaughter",
+      "code": "GRANDDAUGHTER",
+      "i18nKey": "RELATION_GRAND_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Grandfather",
+      "code": "GRANDFATHER",
+      "i18nKey": "RELATION_GRAND_FATER",
+      "active": true
+    },
+    {
+      "name": "Grandmother",
+      "code": "GRANDMOTHER",
+      "i18nKey": "RELATION_GRAND_MOTHER",
+      "active": true
+    },
+    {
+      "name": "Other",
+      "code": "OTHER",
+      "i18nKey": "RELATION_OTHER",
+      "active": true
+    }
+    ]
+}
