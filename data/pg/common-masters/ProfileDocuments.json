@@ -1,6 +1,6 @@
 {
     "tenantId": "pg",
-    "moduleName": "Family",
+    "moduleName": "common-masters",
     "ProfileDocuments": [
         {
             "name": "Identity Proof",
