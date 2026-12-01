@@ -1,16 +1,18 @@
 {
   "tenantId": "pg",
   "moduleName": "Family",
-  "CasteDocumentOptions": [
+  "CasteDocuments": [
     {
       "i18nKey": "CASTE_CERTIFICATE",
       "code": "Caste Certificate",
-      "name": "Caste Certificate"
+      "name": "Caste Certificate",
+      "active": true
     },
     {
       "i18nKey": "COMMUNITY_CERTIFICATE",
       "code": "Community Certificate",
-      "name": "Community Certificate"
+      "name": "Community Certificate",
+      "active": true
     }
   ]
 }

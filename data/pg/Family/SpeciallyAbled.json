@@ -1,8 +1,18 @@
 {
   "tenantId": "pg",
   "moduleName": "Family",
-  "SpeciallyOptions": [
-    { "i18nKey": "YES", "code": "Yes", "name": "Yes" },
-    { "i18nKey": "NO", "code": "No", "name": "No" }
+  "Speciallys": [
+    {
+      "i18nKey": "YES",
+      "code": "Yes",
+      "name": "Yes",
+      "active": true
+    },
+    { 
+      "i18nKey": "NO", 
+      "code": "No", 
+      "name": "No",
+      "active": true
+    }
   ]
 }

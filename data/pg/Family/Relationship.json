@@ -1,7 +1,7 @@
 {
     "tenantId": "pg",
     "moduleName": "Family",
-    "RelationOptions": [
+    "Relations": [
       {
         "name": "Hof",
         "code": "HOF",
