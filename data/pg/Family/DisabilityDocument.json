@@ -1,7 +1,7 @@
 {
   "tenantId": "pg",
   "moduleName": "Family",
-  "Disabilitys": [
+  "DisabilityDocument": [
     {
       "name": "Disability Certificate",
       "code": "Disability Certificate",

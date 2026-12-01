@@ -1,7 +1,7 @@
 {
     "tenantId": "pg",
     "moduleName": "Family",
-    "Births": [
+    "BirthDocument": [
         {
             "name": "10th",
             "code": "10th",

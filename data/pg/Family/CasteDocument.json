@@ -1,7 +1,7 @@
 {
   "tenantId": "pg",
   "moduleName": "Family",
-  "CasteDocuments": [
+  "CasteDocument": [
     {
       "i18nKey": "CASTE_CERTIFICATE",
       "code": "Caste Certificate",
