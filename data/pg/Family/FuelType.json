@@ -1,0 +1,42 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "FuelType": [
+    {
+      "name": "Petrol",
+      "code": "PETROL",
+      "i18nKey": "VEH_PETROL",
+      "active": true
+    },
+    {
+      "name": "Diesel",
+      "code": "DIESEL",
+      "i18nKey": "VEH_DIESEL",
+      "active": true
+    },
+    {
+      "name": "Electric",
+      "code": "ELECTRIC",
+      "i18nKey": "VEH_ELECTRIC",
+      "active": true
+    },
+    {
+      "name": "Cng",
+      "code": "CNG",
+      "i18nKey": "VEH_CNG",
+      "active": true
+    },
+    {
+      "name": "Petrol + Cng",
+      "code": "PETROL_CNG",
+      "i18nKey": "VEH_PETROL_CNG",
+      "active": true
+    },
+    {
+      "name": "Hybrid",
+      "code": "HYBRID",
+      "i18nKey": "VEH_HYBRID",
+      "active": true
+    }
+  ]
+}

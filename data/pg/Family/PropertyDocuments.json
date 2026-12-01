@@ -1,0 +1,18 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "PropertyDocuments": [
+        {
+            "name": "Electricity Bill",
+            "code": "ELECTRICITY_BILL",
+            "i18nKey": "ELECTRICITY_BILL",
+            "active": true
+        },
+        {
+            "name": "Voter ID",
+            "code": "Voter ID",
+            "i18nKey": "VOTER_ID",
+            "active": true
+        }
+    ]
+}

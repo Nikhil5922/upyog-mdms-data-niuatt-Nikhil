@@ -1,0 +1,24 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "VehicleTypes": [
+        {
+            "name": "2_WHEELER",
+            "code": "2_WHEELER",
+            "i18nKey": "2_WHEELER",
+            "active": true
+        },
+        {
+            "name": "3_WHEELER",
+            "code": "3_WHEELER",
+            "i18nKey": "3_WHEELER",
+            "active": true
+        },
+        {
+            "name": "4_WHEELER",
+            "code": "4_WHEELER",
+            "i18nKey": "4_WHEELER",
+            "active": true
+        }
+    ]
+}
