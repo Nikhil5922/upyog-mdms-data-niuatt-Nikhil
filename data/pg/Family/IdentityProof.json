@@ -1,7 +1,7 @@
 {
     "tenantId": "pg",
     "moduleName": "Family",
-    "IdentityProofOptions": [
+    "IdentityProof": [
         {
             "name": "Aadhaar Card",
             "code": "Aadhaar Card",

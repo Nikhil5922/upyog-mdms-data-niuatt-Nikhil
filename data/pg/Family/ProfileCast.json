@@ -1,7 +1,7 @@
 {
     "tenantId": "pg",
     "moduleName": "Family",
-    "CasteOptions": [
+    "ProfileCast": [
         {
             "name": "General",
             "code": "General",
