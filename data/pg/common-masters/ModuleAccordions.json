@@ -1,5 +1,5 @@
 {
-  "supportedEnvironment": ["UAT", "PROD", "TEST"],
+  "supportedEnvironment": ["UAT", "PRODUCTION", "TEST"],
   "supportedRoles": ["CITIZEN", "EMPLOYEE"],
   "tenantId": "pg",
   "moduleName": "common-masters",
@@ -10,16 +10,16 @@
       "i18nKey": "ASSET",
       "name": "ASSET",
       "formTypes": ["ACCORDION", "SINGLE"],
-      "dropdownOptionsForAccortion": [
+      "dropdownOptionsForAccordion": [
         {
           "code": "NEW_REGISTRATION",
-          "i8nKey": "NEW_REGISTRATION",
+          "i18nKey": "NEW_REGISTRATION",
           "value": "NEW_REGISTRATION",
           "enabled": true
         },
         {
           "code": "DOCUMENT_DETAILS",
-          "i8nKey": "DOCUMENT_DETAILS",
+          "i18nKey": "DOCUMENT_DETAILS",
           "value": "DOCUMENT_DETAILS",
           "enabled": true
         }
@@ -51,25 +51,25 @@
       "dropdownOptionsForAccortion": [
         {
           "code": "TRADE_DETAILS",
-          "i8nKey": "TRADE_DETAILS",
+          "i18nKey": "TRADE_DETAILS",
           "value": "TRADE_DETAILS",
           "enabled": true
         },
         {
           "code": "LOCATION_OWNER_DETAILS",
-          "i8nKey": "LOCATION_OWNER_DETAILS",
+          "i18nKey": "LOCATION_OWNER_DETAILS",
           "value": "LOCATION_OWNER_DETAILS",
           "enabled": true
         },
         {
           "code": "DOCUMENT_DETAILS",
-          "i8nKey": "DOCUMENT_DETAILS",
+          "i18nKey": "DOCUMENT_DETAILS",
           "value": "DOCUMENT_DETAILS",
           "enabled": true
         },
         {
           "code": "SUMMARY",
-          "i8nKey": "SUMMARY",
+          "i18nKey": "SUMMARY",
           "value": "SUMMARY",
           "enabled": true
         }

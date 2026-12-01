@@ -12,97 +12,97 @@
       {
       "name": "Spouse",
       "code": "SPOUSE",
-      "i18nKey": "RELATION_SPOUSE",
+      "i18nKey": "SPOUSE",
       "active": true
     },
     {
       "name": "Son",
       "code": "SON",
-      "i18nKey": "RELATION_SON",
+      "i18nKey": "SON",
       "active": true
     },
     {
       "name": "Daughter",
       "code": "DAUGHTER",
-      "i18nKey": "RELATION_DAUGHTER",
+      "i18nKey": "DAUGHTER",
       "active": true
     },
     {
       "name": "Father",
       "code": "FATHER",
-      "i18nKey": "RELATION_FATHER",
+      "i18nKey": "FATHER",
       "active": true
     },
     {
       "name": "Mother",
       "code": "MOTHER",
-      "i18nKey": "RELATION_MOTHER",
+      "i18nKey": "MOTHER",
       "active": true
     },
     {
       "name": "Brother",
       "code": "BROTHER",
-      "i18nKey": "RELATION_BROTHER",
+      "i18nKey": "BROTHER",
       "active": true
     },
     {
       "name": "Dependent",
       "code": "DEPENDENT",
-      "i18nKey": "RELATION_DEPENDENT",
+      "i18nKey": "DEPENDENT",
       "active": true
     },
     {
       "name": "Sister",
       "code": "SISTER",
-      "i18nKey": "RELATION_SISTER",
+      "i18nKey": "SISTER",
       "active": true
     },
     {
       "name": "Guardian",
       "code": "GUARDIAN",
-      "i18nKey": "RELATION_GUARDIAN",
+      "i18nKey": "GUARDIAN",
       "active": true
     },
     {
       "name": "Son In Law",
       "code": "SON IN LAW",
-      "i18nKey": "RELATION_SON_IN_LAW",
+      "i18nKey": "SON_IN_LAW",
       "active": true
     },
     {
       "name": "Daughter In Law",
       "code": "DAUGHTER IN LAW",
-      "i18nKey": "RELATION_DAUGHTERINLAW",
+      "i18nKey": "DAUGHTERINLAW",
       "active": true
     },
     {
       "name": "Grandson",
       "code": "GRANDSON",
-      "i18nKey": "RELATION_GRAND_SON",
+      "i18nKey": "GRAND_SON",
       "active": true
     },
     {
       "name": "Granddaughter",
       "code": "GRANDDAUGHTER",
-      "i18nKey": "RELATION_GRAND_DAUGHTER",
+      "i18nKey": "GRAND_DAUGHTER",
       "active": true
     },
     {
       "name": "Grandfather",
       "code": "GRANDFATHER",
-      "i18nKey": "RELATION_GRAND_FATER",
+      "i18nKey": "GRAND_FATER",
       "active": true
     },
     {
       "name": "Grandmother",
       "code": "GRANDMOTHER",
-      "i18nKey": "RELATION_GRAND_MOTHER",
+      "i18nKey": "GRAND_MOTHER",
       "active": true
     },
     {
       "name": "Other",
       "code": "OTHER",
-      "i18nKey": "RELATION_OTHER",
+      "i18nKey": "OTHER",
       "active": true
     }
     ]

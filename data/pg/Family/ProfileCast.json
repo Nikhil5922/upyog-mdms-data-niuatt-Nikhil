@@ -5,25 +5,25 @@
         {
             "name": "General",
             "code": "General",
-            "i18nKey": "PROFILE_CASTE_GENERAL",
+            "i18nKey": "CASTE_GENERAL",
             "active": true
         },
         {
             "name": "OBC",
             "code": "OBC",
-            "i18nKey": "PROFILE_CASTE_OBC",
+            "i18nKey": "CASTE_OBC",
             "active": true
         },
         {
             "name": "SC",
             "code": "SC",
-            "i18nKey": "PROFILE_CASTE_SC",
+            "i18nKey": "CASTE_SC",
             "active": true
         },
         {
             "name": "ST",
             "code": "ST",
-            "i18nKey": "PROFILE_CASTE_ST",
+            "i18nKey": "CASTE_ST",
             "active": true
         }
     ]
