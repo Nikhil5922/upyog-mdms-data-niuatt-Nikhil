@@ -1,0 +1,18 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "BirthOptions": [
+        {
+            "name": "10th",
+            "code": "10th",
+            "i18nKey": "10TH",
+            "active": true
+        },
+        {
+            "name": "Birth Certificate",
+            "code": "Birth Certificate",
+            "i18nKey": "BIRTH_CERTIFICATE",
+            "active": true
+        }
+    ]
+}
