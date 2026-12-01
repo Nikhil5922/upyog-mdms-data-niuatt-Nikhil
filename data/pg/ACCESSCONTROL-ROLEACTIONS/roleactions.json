@@ -38409,7 +38409,7 @@
       "tenantId": "pg"
     },
     {
-      "rolecode": "THEME_ADMIN",
+      "rolecode": "CONFIG_ADMIN",
       "actionid": 4719,
       "actioncode": "",
       "tenantId": "pg"
