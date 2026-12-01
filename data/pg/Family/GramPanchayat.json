@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "GramPanchayat": [
+        {
+            "name": "Gram Panchayat 1",
+            "code": "GRAM_PANCHAYAT_1",
+            "i18nKey": "GRAM_PANCHAYAT_1",
+            "active": true
+        },
+        {
+            "name": "Gram Panchayat 2",
+            "code": "GRAM_PANCHAYAT_2",
+            "i18nKey": "GRAM_PANCHAYAT_2",
+            "active": true
+        },
+        {
+            "name": "Gram Panchayat 3",
+            "code": "GRAM_PANCHAYAT_3",
+            "i18nKey": "GRAM_PANCHAYAT_3",
+            "active": true
+        },
+        {
+            "name": "Gram Panchayat 4",
+            "code": "GRAM_PANCHAYAT_4",
+            "i18nKey": "GRAM_PANCHAYAT_4",
+            "active": true
+        }
+    ]
+}

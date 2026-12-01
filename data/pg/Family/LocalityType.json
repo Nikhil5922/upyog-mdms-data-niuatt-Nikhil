@@ -1,0 +1,18 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "LocalityType": [
+    {
+      "name": "Urban",
+      "code": "URBAN",
+      "i18nKey": "URBAN",
+      "active": true
+    },
+    {
+      "name": "Rural",
+      "code": "RURAL",
+      "i18nKey": "RURAL",
+      "active": true
+    }
+  ]
+}

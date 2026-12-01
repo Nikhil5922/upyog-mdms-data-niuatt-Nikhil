@@ -1,0 +1,22 @@
+{
+    "tenantId": "pg",
+    "moduleName": "common-masters",
+    "ProfileDocuments": [
+        {
+            "name": "Identity Proof",
+            "code": "IDENTITY_PROOF",
+            "i18nKey": "PROFILE_IDENTITY_PROOF",
+            "label": "PROFILE_IDENTITY_PROOF",
+            "key": "IDENTITY_PROOF",
+            "active": true
+        },
+        {
+            "name": "DOB Proof",
+            "code": "DOB_PROOF",
+            "i18nKey": "PROFILE_DOB_PROOF",
+            "label": "PROFILE_DOB_PROOF",
+            "key": "DOB_PROOF",
+            "active": true
+        }
+    ]
+}

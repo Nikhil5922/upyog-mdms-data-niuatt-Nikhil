@@ -1,0 +1,24 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "TaxIdTypes": [
+        {
+            "name": "PAN",
+            "code": "PAN",
+            "i18nKey": "PROFILE_PAN_NUMBER",
+            "active": true
+        },
+        {
+            "name": "TAN",
+            "code": "TAN",
+            "i18nKey": "PROFILE_TAN_NUMBER",
+            "active": true
+        },
+        {
+            "name": "GST",
+            "code": "GST",
+            "i18nKey": "PROFILE_GST_NUMBER",
+            "active": true
+        }
+    ]
+}

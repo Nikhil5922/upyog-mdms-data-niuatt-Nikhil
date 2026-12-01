@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "Wards": [
+        {
+            "name": "Ward 1",
+            "code": "WARD_1",
+            "i18nKey": "WARD_1",
+            "active": true
+        },
+        {
+            "name": "Ward 2",
+            "code": "WARD_2",
+            "i18nKey": "WARD_2",
+            "active": true
+        },
+        {
+            "name": "Ward 3",
+            "code": "WARD_3",
+            "i18nKey": "WARD_3",
+            "active": true
+        },
+        {
+            "name": "Ward 4",
+            "code": "WARD_4",
+            "i18nKey": "WARD_4",
+            "active": true
+        }
+    ]
+}

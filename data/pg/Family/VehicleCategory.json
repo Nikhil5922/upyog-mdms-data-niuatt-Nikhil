@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "VehicleCategory": [
+        {
+            "name": "PERSONAL",
+            "code": "PERSONAL",
+            "i18nKey": "VEH_PERSONAL",
+            "active": true
+        },
+        {
+            "name": "COMMERCIAL",
+            "code": "COMMERCIAL",
+            "i18nKey": "VEH_COMMERCIAL",
+            "active": true
+        },
+        {
+            "name": "RENTAL",
+            "code": "RENTAL",
+            "i18nKey": "VEH_RENTAL",
+            "active": true
+        },
+        {
+            "name": "COMPANY_PROVIDED",
+            "code": "COMPANY_PROVIDED",
+            "i18nKey": "VEH_COMPANY_PROVIDED",
+            "active": true
+        }
+    ]
+}
