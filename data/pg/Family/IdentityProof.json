@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "IdentityProofOptions": [
+        {
+            "name": "Aadhaar Card",
+            "code": "Aadhaar Card",
+            "i18nKey": "AADHAAR_CARD",
+            "active": true
+        },
+        {
+            "name": "Voter ID",
+            "code": "Voter ID",
+            "i18nKey": "VOTER_ID",
+            "active": true
+        },
+        {
+            "name": "Driving Licence",
+            "code": "Driving Licence",
+            "i18nKey": "DRIVING_LICENCE",
+            "active": true
+        },
+        {
+            "name": "Passport",
+            "code": "Passport",
+            "i18nKey": "PASSPORT",
+            "active": true
+        }
+    ]
+}

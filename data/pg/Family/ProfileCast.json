@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "CasteOptions": [
+        {
+            "name": "General",
+            "code": "General",
+            "i18nKey": "CASTE_GENERAL",
+            "active": true
+        },
+        {
+            "name": "OBC",
+            "code": "OBC",
+            "i18nKey": "CASTE_OBC",
+            "active": true
+        },
+        {
+            "name": "SC",
+            "code": "SC",
+            "i18nKey": "CASTE_SC",
+            "active": true
+        },
+        {
+            "name": "ST",
+            "code": "ST",
+            "i18nKey": "CASTE_ST",
+            "active": true
+        }
+    ]
+}
