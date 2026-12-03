@@ -1,41 +1,48 @@
 {
     "tenantId": "pg",
-    "moduleName": "common-masters",
+    "moduleName": "Family",
     "LandUnits": [
         {
             "code": "ACRE",
             "i18nKey": "Acre",
-            "value": "Acre"
+            "value": "Acre",
+            "active": true
         },
         {
             "code": "BIGHA",
             "i18nKey": "Bigha",
-            "value": "Bigha"
+            "value": "Bigha",
+            "active": true
         },
         {
             "code": "BISWA",
             "i18nKey": "Biswa",
-            "value": "Biswa"
+            "value": "Biswa",
+            "active": true
         },
         {
             "code": "HECTARE",
             "i18nKey": "Hectare",
-            "value": "Hectare"
+            "value": "Hectare",
+            "active": true
         },
         {
             "code": "SQUARE_METER",
             "i18nKey": "Square Meter (sq.m)",
-            "value": "Square Meter"
+            "value": "Square Meter",
+            "active": true
         },
         {
             "code": "SQUARE_FOOT",
             "i18nKey": "Square Foot (sq.ft)",
-            "value": "Square Foot"
+            "value": "Square Foot",
+            "active": true
         },
         {
             "code": "SQUARE_YARD",
             "i18nKey": "Square Yard (Gaj)",
-            "value": "Square Yard"
+            "value": "Square Yard",
+            "active": true
         }
     ]
 }

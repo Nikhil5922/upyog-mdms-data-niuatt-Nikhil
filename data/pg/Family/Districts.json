@@ -1,6 +1,6 @@
 {
     "tenantId": "pg",
-    "moduleName": "common-masters",
+    "moduleName": "Family",
     "Districts": [
         {
             "code": "DISTRICT_1",
