@@ -1,109 +1,630 @@
 {
-    "tenantId": "pg",
-    "moduleName": "Family",
-    "Relationship": [
-      {
-        "name": "Hof",
-        "code": "HOF",
-        "i18nKey":"HOF",
-        "active": true
-      
-      },
-      {
-      "name": "Spouse",
-      "code": "SPOUSE",
-      "i18nKey": "SPOUSE",
-      "active": true
-    },
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "Relationship": [
     {
-      "name": "Son",
-      "code": "SON",
-      "i18nKey": "SON",
-      "active": true
-    },
-    {
-      "name": "Daughter",
-      "code": "DAUGHTER",
-      "i18nKey": "DAUGHTER",
-      "active": true
-    },
-    {
-      "name": "Father",
-      "code": "FATHER",
-      "i18nKey": "FATHER",
-      "active": true
-    },
-    {
-      "name": "Mother",
-      "code": "MOTHER",
-      "i18nKey": "MOTHER",
-      "active": true
-    },
-    {
-      "name": "Brother",
-      "code": "BROTHER",
-      "i18nKey": "BROTHER",
-      "active": true
-    },
-    {
-      "name": "Dependent",
-      "code": "DEPENDENT",
-      "i18nKey": "DEPENDENT",
+      "name": "Hof",
+      "code": "HOF",
+      "i18nKey": "HOF",
       "active": true
     },
     {
       "name": "Sister",
       "code": "SISTER",
-      "i18nKey": "SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SISTER",
       "active": true
     },
     {
-      "name": "Guardian",
-      "code": "GUARDIAN",
-      "i18nKey": "GUARDIAN",
+      "name": "Brother",
+      "code": "BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_BROTHER",
       "active": true
     },
     {
-      "name": "Son In Law",
-      "code": "SON IN LAW",
-      "i18nKey": "SON_IN_LAW",
+      "name": "Mother",
+      "code": "MOTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_MOTHER",
+      "active": true
+    },
+    {
+      "name": "Father",
+      "code": "FATHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_FATHER",
+      "active": true
+    },
+    {
+      "name": "Wife",
+      "code": "WIFE",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE",
+      "active": true
+    },
+    {
+      "name": "Husband",
+      "code": "HUSBAND",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND",
+      "active": true
+    },
+    {
+      "name": "Son",
+      "code": "SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON",
+      "active": true
+    },
+    {
+      "name": "Daughter",
+      "code": "DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Sister's Husband",
+      "code": "SISTERS_HUSBAND",
+      "i18nKey": "FAMILY_RELATIONSHIP_SISTERS_HUSBAND",
+      "active": true
+    },
+    {
+      "name": "Brother's Wife",
+      "code": "BROTHERS_WIFE",
+      "i18nKey": "FAMILY_RELATIONSHIP_BROTHERS_WIFE",
+      "active": true
+    },
+    {
+      "name": "Wife's Sister",
+      "code": "WIFES_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFES_SISTER",
+      "active": true
+    },
+    {
+      "name": "Wife's Brother",
+      "code": "WIFES_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFES_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Husband's Sister",
+      "code": "HUSBANDS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBANDS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Husband's Younger Brother",
+      "code": "HUSBANDS_YOUNGER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBANDS_YOUNGER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Husband's Elder Brother",
+      "code": "HUSBANDS_ELDER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBANDS_ELDER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Mother In Law",
+      "code": "MOTHER_IN_LAW",
+      "i18nKey": "FAMILY_RELATIONSHIP_MOTHER_IN_LAW",
+      "active": true
+    },
+    {
+      "name": "Father In Law",
+      "code": "FATHER_IN_LAW",
+      "i18nKey": "FAMILY_RELATIONSHIP_FATHER_IN_LAW",
+      "active": true
+    },
+    {
+      "name": "Father of Child's Spouse",
+      "code": "FATHER_OF_CHILDS_SPOUSE",
+      "i18nKey": "FAMILY_RELATIONSHIP_FATHER_OF_CHILDS_SPOUSE",
+      "active": true
+    },
+    {
+      "name": "Mother of Child's Spouse",
+      "code": "MOTHER_OF_CHILDS_SPOUSE",
+      "i18nKey": "FAMILY_RELATIONSHIP_MOTHER_OF_CHILDS_SPOUSE",
+      "active": true
+    },
+    {
+      "name": "Aunt (Mother's Sister)",
+      "code": "AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Aunt (Father's Sister)",
+      "code": "AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Aunt (Wife of Mother's Brother)",
+      "code": "AUNT_WIFE_OF_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_AUNT_WIFE_OF_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Aunt (Wife of Father's Elder Brother)",
+      "code": "AUNT_WIFE_OF_FATHERS_ELDER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_AUNT_WIFE_OF_FATHERS_ELDER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Aunt (Wife of Father's Younger Brother)",
+      "code": "AUNT_WIFE_OF_FATHERS_YOUNGER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_AUNT_WIFE_OF_FATHERS_YOUNGER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Uncle (Father's Elder Brother)",
+      "code": "UNCLE_FATHERS_ELDER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_UNCLE_FATHERS_ELDER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Uncle (Father's Younger Brother)",
+      "code": "UNCLE_FATHERS_YOUNGER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_UNCLE_FATHERS_YOUNGER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Uncle (Mother's Brother)",
+      "code": "UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Niece (Sister's Daughter)",
+      "code": "NIECE_SISTERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_NIECE_SISTERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Niece (Brother's Daughter)",
+      "code": "NIECE_BROTHERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_NIECE_BROTHERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Nephew (Sister's Son)",
+      "code": "NEPHEW_SISTERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_NEPHEW_SISTERS_SON",
+      "active": true
+    },
+    {
+      "name": "Nephew (Brother's Son)",
+      "code": "NEPHEW_BROTHERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_NEPHEW_BROTHERS_SON",
+      "active": true
+    },
+    {
+      "name": "Grand Daughter",
+      "code": "GRAND_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Grand Son",
+      "code": "GRAND_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_SON",
+      "active": true
+    },
+    {
+      "name": "Grand Mother (Mother's Side)",
+      "code": "GRAND_MOTHER_MOTHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_MOTHER_MOTHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Grand Mother (Father's Side)",
+      "code": "GRAND_MOTHER_FATHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_MOTHER_FATHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Grandfather (Mother's Side)",
+      "code": "GRANDFATHER_MOTHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRANDFATHER_MOTHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Grandfather (Father's Side)",
+      "code": "GRANDFATHER_FATHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRANDFATHER_FATHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Great-Grandmother (Mother's Side)",
+      "code": "GREAT_GRANDMOTHER_MOTHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GREAT_GRANDMOTHER_MOTHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Great-Grandmother (Father's Side)",
+      "code": "GREAT_GRANDMOTHER_FATHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GREAT_GRANDMOTHER_FATHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Great-Grandfather (Mother's Side)",
+      "code": "GREAT_GRANDFATHER_MOTHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GREAT_GRANDFATHER_MOTHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Great-Grandfather (Father's Side)",
+      "code": "GREAT_GRANDFATHER_FATHERS_SIDE",
+      "i18nKey": "FAMILY_RELATIONSHIP_GREAT_GRANDFATHER_FATHERS_SIDE",
+      "active": true
+    },
+    {
+      "name": "Husband of Wife's Sister",
+      "code": "HUSBAND_OF_WIFES_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND_OF_WIFES_SISTER",
+      "active": true
+    },
+    {
+      "name": "Husband of Husband's Sister",
+      "code": "HUSBAND_OF_HUSBANDS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND_OF_HUSBANDS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Wife of Wife's Brother",
+      "code": "WIFE_OF_WIFES_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_WIFES_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Wife of Husband's Elder Brother",
+      "code": "WIFE_OF_HUSBANDS_ELDER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_HUSBANDS_ELDER_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Wife of Husband's Younger Brother",
+      "code": "WIFE_OF_HUSBANDS_YOUNGER_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_HUSBANDS_YOUNGER_BROTHER",
       "active": true
     },
     {
       "name": "Daughter In Law",
-      "code": "DAUGHTER IN LAW",
-      "i18nKey": "DAUGHTERINLAW",
+      "code": "DAUGHTER_IN_LAW",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_IN_LAW",
       "active": true
     },
     {
-      "name": "Grandson",
-      "code": "GRANDSON",
-      "i18nKey": "GRAND_SON",
+      "name": "Son In Law",
+      "code": "SON_IN_LAW",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_IN_LAW",
       "active": true
     },
     {
-      "name": "Granddaughter",
-      "code": "GRANDDAUGHTER",
-      "i18nKey": "GRAND_DAUGHTER",
+      "name": "Not Available",
+      "code": "NOT_AVAILABLE",
+      "i18nKey": "FAMILY_RELATIONSHIP_NOT_AVAILABLE",
       "active": true
     },
     {
-      "name": "Grandfather",
-      "code": "GRANDFATHER",
-      "i18nKey": "GRAND_FATER",
+      "name": "Niece (Wife's Sister's Daughter)",
+      "code": "NIECE_WIFES_SISTERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_NIECE_WIFES_SISTERS_DAUGHTER",
       "active": true
     },
     {
-      "name": "Grandmother",
-      "code": "GRANDMOTHER",
-      "i18nKey": "GRAND_MOTHER",
+      "name": "Grand Daughter In Law",
+      "code": "GRAND_DAUGHTER_IN_LAW",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_DAUGHTER_IN_LAW",
       "active": true
     },
     {
-      "name": "Other",
-      "code": "OTHER",
-      "i18nKey": "OTHER",
+      "name": "Step Brother",
+      "code": "STEP_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_STEP_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Step Mother",
+      "code": "STEP_MOTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_STEP_MOTHER",
+      "active": true
+    },
+    {
+      "name": "Great Grand Daughter",
+      "code": "GREAT_GRAND_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GREAT_GRAND_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Great Grand Son",
+      "code": "GREAT_GRAND_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_GREAT_GRAND_SON",
+      "active": true
+    },
+    {
+      "name": "Grand Son In Law",
+      "code": "GRAND_SON_IN_LAW",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_SON_IN_LAW",
+      "active": true
+    },
+    {
+      "name": "Daughter of Husband's Brother",
+      "code": "DAUGHTER_OF_HUSBANDS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_HUSBANDS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Husband's Sister",
+      "code": "DAUGHTER_OF_HUSBANDS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_HUSBANDS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Son of Husband's Brother",
+      "code": "SON_OF_HUSBANDS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_HUSBANDS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Son of Husband's Sister",
+      "code": "SON_OF_HUSBANDS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_HUSBANDS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Son of Wife's Brother",
+      "code": "SON_OF_WIFES_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_WIFES_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Son of Wife's Sister",
+      "code": "SON_OF_WIFES_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_WIFES_SISTER",
+      "active": true
+    },
+    {
+      "name": "Wife of Nephew (Brother's Son)",
+      "code": "WIFE_OF_NEPHEW_BROTHERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_NEPHEW_BROTHERS_SON",
+      "active": true
+    },
+    {
+      "name": "Wife of Nephew (Sister's Son)",
+      "code": "WIFE_OF_NEPHEW_SISTERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_NEPHEW_SISTERS_SON",
+      "active": true
+    },
+    {
+      "name": "Husband of Niece (Brother's Daughter)",
+      "code": "HUSBAND_OF_NIECE_BROTHERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND_OF_NIECE_BROTHERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Husband of Niece (Sister's Daughter)",
+      "code": "HUSBAND_OF_NIECE_SISTERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND_OF_NIECE_SISTERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Son of Nephew (Brother's Son)",
+      "code": "SON_OF_NEPHEW_BROTHERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_NEPHEW_BROTHERS_SON",
+      "active": true
+    },
+    {
+      "name": "Son of Nephew (Sister's Son)",
+      "code": "SON_OF_NEPHEW_SISTERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_NEPHEW_SISTERS_SON",
+      "active": true
+    },
+    {
+      "name": "Daughter of Nephew (Brother's Son)",
+      "code": "DAUGHTER_OF_NEPHEW_BROTHERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_NEPHEW_BROTHERS_SON",
+      "active": true
+    },
+    {
+      "name": "Daughter of Nephew (Sister's Son)",
+      "code": "DAUGHTER_OF_NEPHEW_SISTERS_SON",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_NEPHEW_SISTERS_SON",
+      "active": true
+    },
+    {
+      "name": "Son of Niece (Brother's Daughter)",
+      "code": "SON_OF_NIECE_BROTHERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_NIECE_BROTHERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Son of Niece (Sister's Daughter)",
+      "code": "SON_OF_NIECE_SISTERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_NIECE_SISTERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Niece (Brother's Daughter)",
+      "code": "DAUGHTER_OF_NIECE_BROTHERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_NIECE_BROTHERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Niece (Sister's Daughter)",
+      "code": "DAUGHTER_OF_NIECE_SISTERS_DAUGHTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_NIECE_SISTERS_DAUGHTER",
+      "active": true
+    },
+    {
+      "name": "Husband of Aunt (Father's Sister)",
+      "code": "HUSBAND_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Husband of Aunt (Mother's Sister)",
+      "code": "HUSBAND_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_HUSBAND_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Wife of Uncle (Father's Brother)",
+      "code": "WIFE_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Wife of Uncle (Mother's Brother)",
+      "code": "WIFE_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_WIFE_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Son of Aunt (Father's Sister)",
+      "code": "SON_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Son of Aunt (Mother's Sister)",
+      "code": "SON_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Son of Uncle (Father's Brother)",
+      "code": "SON_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Son of Uncle (Mother's Brother)",
+      "code": "SON_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Aunt (Father's Sister)",
+      "code": "DAUGHTER_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Aunt (Mother's Sister)",
+      "code": "DAUGHTER_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Uncle (Father's Brother)",
+      "code": "DAUGHTER_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Uncle (Mother's Brother)",
+      "code": "DAUGHTER_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Daughter In Law of Aunt (Father's Sister)",
+      "code": "DAUGHTER_IN_LAW_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_IN_LAW_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Daughter In Law of Aunt (Mother's Sister)",
+      "code": "DAUGHTER_IN_LAW_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_IN_LAW_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Daughter In Law of Uncle (Father's Brother)",
+      "code": "DAUGHTER_IN_LAW_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_IN_LAW_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Daughter In Law of Uncle (Mother's Brother)",
+      "code": "DAUGHTER_IN_LAW_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_IN_LAW_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Grand Son of Aunt (Father's Sister)",
+      "code": "GRAND_SON_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_SON_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Grand Son of Aunt (Mother's Sister)",
+      "code": "GRAND_SON_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_SON_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Grand Son of Uncle (Father's Brother)",
+      "code": "GRAND_SON_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_SON_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Grand Son of Uncle (Mother's Brother)",
+      "code": "GRAND_SON_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_SON_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Grand Daughter of Aunt (Father's Sister)",
+      "code": "GRAND_DAUGHTER_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_DAUGHTER_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Grand Daughter of Aunt (Mother's Sister)",
+      "code": "GRAND_DAUGHTER_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_DAUGHTER_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Grand Daughter of Uncle (Father's Brother)",
+      "code": "GRAND_DAUGHTER_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_DAUGHTER_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Grand Daughter of Uncle (Mother's Brother)",
+      "code": "GRAND_DAUGHTER_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_GRAND_DAUGHTER_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Son In Law of Aunt (Father's Sister)",
+      "code": "SON_IN_LAW_OF_AUNT_FATHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_IN_LAW_OF_AUNT_FATHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Son In Law of Aunt (Mother's Sister)",
+      "code": "SON_IN_LAW_OF_AUNT_MOTHERS_SISTER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_IN_LAW_OF_AUNT_MOTHERS_SISTER",
+      "active": true
+    },
+    {
+      "name": "Son In Law of Uncle (Father's Brother)",
+      "code": "SON_IN_LAW_OF_UNCLE_FATHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_IN_LAW_OF_UNCLE_FATHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Son In Law of Uncle (Mother's Brother)",
+      "code": "SON_IN_LAW_OF_UNCLE_MOTHERS_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_SON_IN_LAW_OF_UNCLE_MOTHERS_BROTHER",
+      "active": true
+    },
+    {
+      "name": "Daughter of Wife's Brother",
+      "code": "DAUGHTER_OF_WIFES_BROTHER",
+      "i18nKey": "FAMILY_RELATIONSHIP_DAUGHTER_OF_WIFES_BROTHER",
       "active": true
     }
-    ]
+  ]
 }

@@ -21,8 +21,8 @@
       "city": {
         "name": "City A",
         "localName": null,
-        "districtCode": "CITYA",
-        "districtName": null,
+        "districtCode": "DISTRICT_1",
+        "districtName": "DISTRICT_1",
         "districtTenantCode": "pg.citya",
         "regionName": null,
         "ulbGrade": "Municipal Corporation",
@@ -57,8 +57,8 @@
       "city": {
         "name": "City B",
         "localName": null,
-        "districtCode": "CITYB",
-        "districtName": null,
+        "districtCode": "DISTRICT_2",
+        "districtName": "DISTRICT_2",
         "districtTenantCode": "pg.cityb",
         "regionName": null,
         "ulbGrade": "Municipal Corporation",
@@ -92,8 +92,8 @@
       "city": {
         "name": "City C",
         "localName": null,
-        "districtCode": "CITYC",
-        "districtName": null,
+        "districtCode": "DISTRICT_3",
+        "districtName": "DISTRICT_3",
         "districtTenantCode": "pg.cityc",
         "regionName": null,
         "ulbGrade": "Municipal Corporation",
@@ -127,8 +127,8 @@
       "city": {
         "name": "City D",
         "localName": null,
-        "districtCode": "CITYD",
-        "districtName": null,
+        "districtCode": "DISTRICT_4",
+        "districtName": "DISTRICT_4",
         "districtTenantCode": "pg.cityd",
         "regionName": null,
         "ulbGrade": "Municipal Corporation",

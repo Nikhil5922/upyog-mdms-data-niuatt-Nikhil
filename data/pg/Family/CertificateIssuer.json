@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "CertificateIssuer": [
+        {
+            "name": "District Medical Board",
+            "code": "DISTRICT_MEDICAL_BOARD",
+            "i18nKey": "FAMILY_CERTIFICATE_ISSUER_DISTRICT_MEDICAL_BOARD",
+            "active": true
+        },
+        {
+            "name": "Civil Surgeon",
+            "code": "CIVIL_SURGEON",
+            "i18nKey": "FAMILY_CERTIFICATE_ISSUER_CIVIL_SURGEON",
+            "active": true
+        },
+        {
+            "name": "Chief Medical Officer",
+            "code": "CHIEF_MEDICAL_OFFICER",
+            "i18nKey": "FAMILY_CERTIFICATE_ISSUER_CHIEF_MEDICAL_OFFICER",
+            "active": true
+        },
+        {
+            "name": "Medical Officer",
+            "code": "MEDICAL_OFFICER",
+            "i18nKey": "FAMILY_CERTIFICATE_ISSUER_MEDICAL_OFFICER",
+            "active": true
+        }
+    ]
+}

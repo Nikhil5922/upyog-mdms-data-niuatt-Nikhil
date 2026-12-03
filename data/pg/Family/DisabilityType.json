@@ -1,0 +1,42 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "DisabilityType": [
+        {
+            "name": "Locomotor Disability",
+            "code": "LOCOMOTOR_DISABILITY",
+            "i18nKey": "FAMILY_DISABILITY_TYPE_LOCOMOTOR_DISABILITY",
+            "active": true
+        },
+        {
+            "name": "Visual Impairment",
+            "code": "VISUAL_IMPAIRMENT",
+            "i18nKey": "FAMILY_DISABILITY_TYPE_VISUAL_IMPAIRMENT",
+            "active": true
+        },
+        {
+            "name": "Hearing Impairment",
+            "code": "HEARING_IMPAIRMENT",
+            "i18nKey": "FAMILY_DISABILITY_TYPE_HEARING_IMPAIRMENT",
+            "active": true
+        },
+        {
+            "name": "Speech and Language Disability",
+            "code": "SPEECH_AND_LANGUAGE_DISABILITY",
+            "i18nKey": "FAMILY_DISABILITY_TYPE_SPEECH_AND_LANGUAGE_DISABILITY",
+            "active": true
+        },
+        {
+            "name": "Intellectual Disability",
+            "code": "INTELLECTUAL_DISABILITY",
+            "i18nKey": "FAMILY_DISABILITY_TYPE_INTELLECTUAL_DISABILITY",
+            "active": true
+        },
+        {
+            "name": "Multiple Disabilities",
+            "code": "MULTIPLE_DISABILITIES",
+            "i18nKey": "FAMILY_DISABILITY_TYPE_MULTIPLE_DISABILITIES",
+            "active": true
+        }
+    ]
+}

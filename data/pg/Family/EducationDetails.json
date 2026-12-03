@@ -1,0 +1,54 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "EducationDetails": [
+    {
+      "name": "Below 10th",
+      "code": "BELOW_10TH",
+      "i18nKey": "PROFILE_EDUCATION_BELOW_10TH",
+      "active": true
+    },
+    {
+      "name": "10th",
+      "code": "10TH",
+      "i18nKey": "PROFILE_EDUCATION_10TH",
+      "active": true
+    },
+    {
+      "name": "12th",
+      "code": "12TH",
+      "i18nKey": "PROFILE_EDUCATION_12TH",
+      "active": true
+    },
+    {
+      "name": "ITI",
+      "code": "ITI",
+      "i18nKey": "PROFILE_EDUCATION_ITI",
+      "active": true
+    },
+    {
+      "name": "Polytechnic",
+      "code": "POLYTECHNIC",
+      "i18nKey": "PROFILE_EDUCATION_POLYTECHNIC",
+      "active": true
+    },
+    {
+      "name": "Graduate",
+      "code": "GRADUATE",
+      "i18nKey": "PROFILE_EDUCATION_GRADUATE",
+      "active": true
+    },
+    {
+      "name": "Post Graduate",
+      "code": "POST_GRADUATE",
+      "i18nKey": "PROFILE_EDUCATION_POST_GRADUATE",
+      "active": true
+    },
+    {
+      "name": "Doctorate",
+      "code": "DOCTORATE",
+      "i18nKey": "PROFILE_EDUCATION_DOCTORATE",
+      "active": true
+    }
+  ]
+}
