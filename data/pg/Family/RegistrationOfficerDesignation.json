@@ -1,0 +1,24 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "RegistrationOfficerDesignation": [
+        {
+            "name": "Registrar",
+            "code": "REGISTRAR",
+            "i18nKey": "FAMILY_REGISTRATION_OFFICER_DESIGNATION_REGISTRAR",
+            "active": true
+        },
+        {
+            "name": "Sub-Registrar",
+            "code": "SUB_REGISTRAR",
+            "i18nKey": "FAMILY_REGISTRATION_OFFICER_DESIGNATION_SUB_REGISTRAR",
+            "active": true
+        },
+        {
+            "name": "Medical Officer",
+            "code": "MEDICAL_OFFICER",
+            "i18nKey": "FAMILY_REGISTRATION_OFFICER_DESIGNATION_MEDICAL_OFFICER",
+            "active": true
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "ElectricityConsumptionFrom": [
+    {
+      "name": "Self",
+      "code": "SELF",
+      "i18nKey": "FAMILY_ELECTRICITY_CONSUME_SELF",
+      "active": true
+    },
+    {
+      "name": "Owner",
+      "code": "OWNER",
+      "i18nKey": "FAMILY_ELECTRICITY_CONSUME_OWNER",
+      "active": true
+    }
+  ]
+}
