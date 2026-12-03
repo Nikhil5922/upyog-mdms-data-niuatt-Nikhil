@@ -21,7 +21,7 @@
       "city": {
         "name": "City A",
         "localName": null,
-        "districtCode": "CITYA",
+        "districtCode": "DISTRICT_1",
         "districtName": "DISTRICT_1",
         "districtTenantCode": "pg.citya",
         "regionName": null,
@@ -57,7 +57,7 @@
       "city": {
         "name": "City B",
         "localName": null,
-        "districtCode": "CITYB",
+        "districtCode": "DISTRICT_2",
         "districtName": "DISTRICT_2",
         "districtTenantCode": "pg.cityb",
         "regionName": null,
@@ -92,7 +92,7 @@
       "city": {
         "name": "City C",
         "localName": null,
-        "districtCode": "CITYC",
+        "districtCode": "DISTRICT_3",
         "districtName": "DISTRICT_3",
         "districtTenantCode": "pg.cityc",
         "regionName": null,
@@ -127,7 +127,7 @@
       "city": {
         "name": "City D",
         "localName": null,
-        "districtCode": "CITYD",
+        "districtCode": "DISTRICT_4",
         "districtName": "DISTRICT_4",
         "districtTenantCode": "pg.cityd",
         "regionName": null,
