@@ -31657,6 +31657,20 @@
       "code": "null",
       "path": "",
       "navigationURL": ""
+    },
+    {
+      "id": 4834,
+      "name": "Generate Unique ID for Rural Property",
+      "url": "/family/v1/rural-property/_generateId",
+      "displayName": "Generate Unique ID for Rural Property",
+      "orderNumber": 0,
+      "queryParams": "",
+      "parentModule": "Family",
+      "enabled": true,
+      "serviceCode": "upyog-family-service",
+      "code": "null",
+      "path": "",
+      "navigationURL": ""
     }
   ]
 }

@@ -39787,6 +39787,12 @@
       "actionid": 4833,
       "actioncode": "",
       "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4834,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }
