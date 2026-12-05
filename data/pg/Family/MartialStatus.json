@@ -15,12 +15,6 @@
       "active": true
     },
     {
-      "name": "Widower",
-      "code": "WIDOWER",
-      "i18nKey": "FAMILY_MARITAL_WIDOWER",
-      "active": true
-    },
-    {
       "name": "Divorced",
       "code": "DIVORCED",
       "i18nKey": "FAMILY_MARITAL_DIVORCED",
