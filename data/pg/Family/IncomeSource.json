@@ -1,6 +1,6 @@
 {
     "tenantId": "pg",
-    "modulename": "Family",
+    "moduleName": "Family",
     "IncomeSource": [
         {
             "i18nKey": "PROFILE_INCOME_SOURCE_SALARIED",
