@@ -1,0 +1,30 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "Districts": [
+        {
+            "code": "DISTRICT_1",
+            "name": "DISTRICT_1",
+            "i18nkey": "DISTRICT_1",
+            "active": true
+        },
+        {
+            "code": "DISTRICT_2",
+            "name": "DISTRICT_2",
+            "i18nkey": "DISTRICT_2",
+            "active": true
+        },
+        {
+            "code": "DISTRICT_3",
+            "name": "DISTRICT_3",
+            "i18nkey": "DISTRICT_3",
+            "active": true
+        },
+        {
+            "code": "DISTRICT_4",
+            "name": "DISTRICT_4",
+            "i18nkey": "DISTRICT_4",
+            "active": true
+        }
+    ]
+}

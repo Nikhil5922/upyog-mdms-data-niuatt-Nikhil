@@ -39823,6 +39823,12 @@
       "actionid": 4836,
       "actioncode": "",
       "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4834,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }

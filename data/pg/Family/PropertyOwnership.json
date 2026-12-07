@@ -1,0 +1,18 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "PropertyOwnership": [
+    {
+      "name": "Owner",
+      "code": "OWNER",
+      "i18nKey": "FAMILY_PROPERTY_OWNERSHIP_OWNER",
+      "active": true
+    },
+    {
+      "name": "Rented",
+      "code": "RENTED",
+      "i18nKey": "FAMILY_PROPERTY_OWNERSHIP_RENTED",
+      "active": true
+    }
+  ]
+}

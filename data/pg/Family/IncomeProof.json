@@ -1,0 +1,18 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "IncomeProof": [
+        {
+            "name": "Salary Slip",
+            "code": "SALARY_SLIP",
+            "i18nKey": "PROFILE_INCOME_PROOF_SALARY_SLIPS",
+            "active": true
+        },
+        {
+            "name": "ITR",
+            "code": "ITR",
+            "i18nKey": "PROFILE_INCOME_PROOF_ITR",
+            "active": true
+        }
+    ]
+}

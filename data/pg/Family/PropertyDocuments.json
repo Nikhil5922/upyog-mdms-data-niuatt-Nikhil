@@ -1,0 +1,54 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "PropertyDocuments": [
+        {
+            "name": "Registered Sale Deed",
+            "code": "REGISTERED_SALE_DEED",
+            "i18nKey": "REGISTERED_SALE_DEED",
+            "active": true
+        },
+        {
+            "name": "Mother Deed (Parent Deed) & Link Documents",
+            "code": "MOTHER_DEED_AND_LINK_DOCUMENTS",
+            "i18nKey": "MOTHER_DEED_AND_LINK_DOCUMENTS",
+            "active": true
+        },
+        {
+            "name": "Conveyance Deed",
+            "code": "CONVEYANCE_DEED",
+            "i18nKey": "CONVEYANCE_DEED",
+            "active": true
+        },
+        {
+            "name": "Gift Deed",
+            "code": "GIFT_DEED",
+            "i18nKey": "GIFT_DEED",
+            "active": true
+        },
+        {
+            "name": "Partition Deed / Relinquishment Deed",
+            "code": "PARTITION_DEED_RELINQUISHMENT_DEED",
+            "i18nKey": "PARTITION_DEED_RELINQUISHMENT_DEED",
+            "active": true
+        },
+        {
+            "name": "Allotment Letter / Lease Deed / Patta",
+            "code": "ALLOTMENT_LETTER_LEASE_DEED_PATTA",
+            "i18nKey": "ALLOTMENT_LETTER_LEASE_DEED_PATTA",
+            "active": true
+        },
+        {
+            "name": "Probated Will / Succession Certificate / Legal Heir Certificate",
+            "code": "PROBATED_WILL_SUCCESSION_LEGAL_HEIR_CERTIFICATE",
+            "i18nKey": "PROBATED_WILL_SUCCESSION_LEGAL_HEIR_CERTIFICATE",
+            "active": true
+        },
+        {
+            "name": "Mutation Certificate",
+            "code": "MUTATION_CERTIFICATE",
+            "i18nKey": "MUTATION_CERTIFICATE",
+            "active": true
+        }
+    ]
+}

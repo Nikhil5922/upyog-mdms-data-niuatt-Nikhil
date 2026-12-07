@@ -1,0 +1,18 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "DisabilityDocument": [
+    {
+      "name": "Disability Certificate",
+      "code": "Disability Certificate",
+      "i18nKey": "DISABILITY_CERTIFICATE",
+      "active": true
+    },
+    {
+      "name": "UDID Card",
+      "code": "UDID Card",
+      "i18nKey": "UDID_CARD",
+      "active": true
+    }
+  ]
+}

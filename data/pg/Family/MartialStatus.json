@@ -1,0 +1,24 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "MartialStatus": [
+    {
+      "name": "Married",
+      "code": "MARRIED",
+      "i18nKey": "FAMILY_MARITAL_MARRIED",
+      "active": true
+    },
+    {
+      "name": "Unmarried",
+      "code": "UNMARRIED",
+      "i18nKey": "FAMILY_MARITAL_UNMARRIED",
+      "active": true
+    },
+    {
+      "name": "Divorced",
+      "code": "DIVORCED",
+      "i18nKey": "FAMILY_MARITAL_DIVORCED",
+      "active": true
+    }
+  ]
+}

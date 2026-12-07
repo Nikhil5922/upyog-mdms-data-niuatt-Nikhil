@@ -1,0 +1,48 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "IncomeSource": [
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_SALARIED",
+            "code": "SALARIED",
+            "name": "Salaried",
+            "active": true
+        },
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_AGRICULTURE",
+            "code": "AGRICULTURE",
+            "name": "Agriculture",
+            "active": true
+        },
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_DAILY_WAGER",
+            "code": "DAILY_WAGER",
+            "name": "Daily Wager",
+            "active": true
+        },
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_CATTLE",
+            "code": "CATTLE",
+            "name": "Cattle",
+            "active": true
+        },
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_GOVT_PENSION",
+            "code": "GOVT_PENSION",
+            "name": "Govt Pension",
+            "active": true
+        },
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_HONORARIUM",
+            "code": "HONORARIUM",
+            "name": "Honorarium",
+            "active": true
+        },
+        {
+            "i18nKey": "PROFILE_INCOME_SOURCE_INTEREST",
+            "code": "INTEREST",
+            "name": "Interest",
+            "active": true
+        }
+    ]
+}
