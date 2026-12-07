@@ -8,10 +8,10 @@
       "i18nKey": "DISABILITY_CERTIFICATE",
       "active": true
     },
-    {
-      "name": "UDID Card",
+    { 
+      "name": "UDID Card" ,
       "code": "UDID Card",
-      "i18nKey": "UDID_CARD",
+      "i18nKey": "UDID_CARD",  
       "active": true
     }
   ]
