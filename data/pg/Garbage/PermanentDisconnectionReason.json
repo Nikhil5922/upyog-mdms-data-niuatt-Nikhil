@@ -1,0 +1,26 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "PermanentDisconnectionReason": [
+    {
+      "name": "Building Demolition",
+      "code": "BUILDING_DEMOLITION",
+      "active": true
+    },
+    {
+      "name": "Property Reconstruction",
+      "code": "PROPERTY_RECONSTRUCTION",
+      "active": true
+    },
+    {
+      "name": "Land Consolidation",
+      "code": "LAND_CONSOLIDATION",
+      "active": true
+    },
+    {
+      "name": "Other",
+      "code": "OTHER",
+      "active": true
+    }
+  ]
+}

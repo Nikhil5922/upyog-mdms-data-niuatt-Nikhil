@@ -31709,15 +31709,57 @@
       "path": "Family ID Reports"
     },
     {
-      "id": 4840,
-      "name": "Advertisement Booking Detail Search",
-      "url": "/adv-services/booking/v1/_detailsearch",
-      "displayName": "Advertisement Booking Detail Search",
-      "orderNumber": 1,
-      "enabled": false,
-      "serviceCode": "adv-services",
+      "id": 4837,
+      "name": "Search Bank Branch Details by IFSC",
+      "url": "/requester-services-dx/ifsc/v1/_search",
+      "displayName": "Search Bank Branch Details by IFSC",
+      "orderNumber": 0,
+      "queryParams": "",
+      "parentModule": "Requester Services",
+      "enabled": true,
+      "serviceCode": "requester-services-dx",
       "code": "null",
-      "path": ""
-    }
+      "path": "",
+      "navigationURL": ""
+    },
+    {
+      "id": 4838,
+      "name": "Verify Voter ID Details with Election Commission of India",
+      "url": "/requester-services-dx/voterid/v1/_verify",
+      "displayName": "Verify Voter ID Details with Election Commission of India",
+      "orderNumber": 0,
+      "queryParams": "",
+      "parentModule": "Requester Services",
+      "enabled": true,
+      "serviceCode": "requester-services-dx",
+      "code": "null",
+      "path": "",
+      "navigationURL": ""
+    },
+    {
+      "id": 4839,
+      "name": "Verify Aadhaar Detail",
+      "url": "/requester-services-dx/aadhaar/v1/_validate",
+      "displayName": "Verify Aadhaar Detail",
+      "orderNumber": 0,
+      "queryParams": "",
+      "parentModule": "Requester Services",
+      "enabled": true,
+      "serviceCode": "requester-services-dx",
+      "code": "null",
+      "path": "",
+      "navigationURL": ""
+    },
+	{
+		"id": 4840,
+		"name": "Advertisement Booking Detail Search",
+		"url": "/adv-services/booking/v1/_detailsearch",
+		"displayName": "Advertisement Booking Detail Search",
+		"orderNumber": 1,
+		"enabled": false,
+		"serviceCode": "adv-services",
+		"code": "null",
+		"path": ""	
+	}
   ]
 }
