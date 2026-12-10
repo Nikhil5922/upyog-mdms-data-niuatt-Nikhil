@@ -31749,6 +31749,17 @@
       "code": "null",
       "path": "",
       "navigationURL": ""
-    }
+    },
+	{
+		"id": 4840,
+		"name": "Advertisement Booking Detail Search",
+		"url": "/adv-services/booking/v1/_detailsearch",
+		"displayName": "Advertisement Booking Detail Search",
+		"orderNumber": 1,
+		"enabled": false,
+		"serviceCode": "adv-services",
+		"code": "null",
+		"path": ""	
+	}
   ]
 }
