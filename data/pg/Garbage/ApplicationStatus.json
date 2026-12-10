@@ -1,0 +1,76 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "ApplicationStatus": [
+    {
+      "name": "Initiated",
+      "code": "INITIATED",
+      "active": true
+    },
+    {
+      "name": "Pending For Verification",
+      "code": "PENDING_FOR_VERIFICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Approval",
+      "code": "PENDING_FOR_APPROVAL",
+      "active": true
+    },
+    {
+      "name": "Edit Application",
+      "code": "EDIT_APPLICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Disconnection Verification",
+      "code": "PENDING_FOR_DISCONNECTION_VERIFICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Disconnection Approval",
+      "code": "PENDING_FOR_DISCONNECTION_APPROVAL",
+      "active": true
+    },
+    {
+      "name": "Pending For Permanent Disconnection Verification",
+      "code": "PENDING_FOR_PERMANENT_DISCONNECTION_VERIFICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Permanent Disconnection Approval",
+      "code": "PENDING_FOR_PERMANENT_DISCONNECTION_APPROVAL",
+      "active": true
+    },
+    {
+      "name": "Approved",
+      "code": "APPROVED",
+      "active": true
+    },
+    {
+      "name": "Disconnected",
+      "code": "DISCONNECTED",
+      "active": true
+    },
+    {
+      "name": "Permanently Disconnected",
+      "code": "PERMANENTLY_DISCONNECTED",
+      "active": true
+    },
+    {
+      "name": "Rejected",
+      "code": "REJECTED",
+      "active": true
+    },
+    {
+      "name": "Pending For Payment",
+      "code": "PENDING_FOR_PAYMENT",
+      "active": true
+    },
+    {
+      "name": "Paid",
+      "code": "PAID",
+      "active": true
+    }
+  ]
+}

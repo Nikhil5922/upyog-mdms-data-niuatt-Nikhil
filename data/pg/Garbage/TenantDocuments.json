@@ -1,0 +1,74 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "TenantRequiredDocuments": [
+    {
+      "code": "APPLICANT.IDENTITYPROOF",
+      "documentType": "APPLICANT.IDENTITYPROOF",
+      "required": true,
+      "active": true,
+      "hasDropdown": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "APPLICANT.IDENTITYPROOF.AADHAAR",
+          "active": true
+        },
+        {
+          "code": "APPLICANT.IDENTITYPROOF.PAN",
+          "active": true
+        },
+        {
+          "code": "APPLICANT.IDENTITYPROOF.PASSPORT",
+          "active": true
+        },
+        {
+          "code": "APPLICANT.IDENTITYPROOF.VOTERID",
+          "active": true
+        }
+      ],
+      "description": "APPLICANT.IDENTITYPROOF_DESCRIPTION"
+    },
+    {
+      "code": "APPLICANT.RENTPROOF",
+      "documentType": "APPLICANT.RENTPROOF",
+      "required": true,
+      "active": true,
+      "hasDropdown": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "APPLICANT.RENTPROOF.RENTAGREEMENT",
+          "active": true
+        },
+        {
+          "code": "APPLICANT.RENTPROOF.LEASEDEED",
+          "active": true
+        }
+      ],
+      "description": "APPLICANT.RENTPROOF_DESCRIPTION"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "ReconnectionReason": [
+    {
+      "name": "Reoccupied",
+      "code": "REOCCUPIED",
+      "active": true
+    },
+    {
+      "name": "New Tenant Moved In",
+      "code": "NEW_TENANT_MOVED_IN",
+      "active": true
+    },
+    {
+      "name": "Renovation Complete",
+      "code": "RENOVATION_COMPLETE",
+      "active": true
+    },
+    {
+      "name": "Other",
+      "code": "OTHER",
+      "active": true
+    }
+  ]
+}
