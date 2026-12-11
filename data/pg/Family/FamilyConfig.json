@@ -4,7 +4,7 @@
     "FamilyConfig": [
         {
            "isworkflowEnabled": true,
-           "isPropertyServiceEnabled": true
+           "isUpyogPropertyServiceEnabled": true
         }
     ]
 }
