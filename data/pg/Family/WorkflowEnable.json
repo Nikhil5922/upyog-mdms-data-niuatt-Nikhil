@@ -1,0 +1,11 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "WorkflowEnable": [
+        {
+           "moduleName": "family-service",
+           "businessService": "family-service",
+           "workflowEnabled": true
+        }
+    ]
+}
