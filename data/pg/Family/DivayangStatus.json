@@ -1,0 +1,16 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "DivyangStatus": [
+        {
+            "code": "PERMANENT",
+            "name": "Permanent",
+            "active": true
+        },
+        {
+            "code": "TEMPORARY",
+            "name": "Temporary",
+            "active": true
+        }
+    ]
+}

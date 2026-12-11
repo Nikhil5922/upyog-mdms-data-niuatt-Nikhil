@@ -1,0 +1,10 @@
+{
+    "tenantId": "pg",
+    "moduleName": "Family",
+    "FamilyConfig": [
+        {
+           "isworkflowEnabled": true,
+           "isUpyogPropertyServiceEnabled": true
+        }
+    ]
+}
