@@ -31865,6 +31865,17 @@
       "serviceCode": "request-service",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 4851,
+      "name": "Detail Search Tree Pruning application",
+      "url": "/tp-services/tree-pruning/v1/_detailsearch",
+      "displayName": "Detail Search Tree Pruning application",
+      "orderNumber": 4,
+      "enabled": false,
+      "serviceCode": "tp-services",
+      "code": "null",
+      "path": ""
     }
   ]
 }
