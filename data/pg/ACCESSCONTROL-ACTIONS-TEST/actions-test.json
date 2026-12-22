@@ -15793,6 +15793,28 @@
       "path": ""
     },
     {
+      "id": 10011,
+      "name": "Backfill Pet registration applications",
+      "url": "/pet-services/pet-registration/_backfill",
+      "displayName": "Backfill Pet Applications",
+      "orderNumber": 3,
+      "enabled": false,
+      "serviceCode": "pet-services",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 10012,
+      "name": "Count Pet registration backfill applications",
+      "url": "/pet-services/pet-registration/_backfill/count",
+      "displayName": "Count Pet Backfill Applications",
+      "orderNumber": 3,
+      "enabled": false,
+      "serviceCode": "pet-services",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 2611,
       "name": "PTR_CREATE_PET_APPLICATION",
       "url": "digit-ui-card",

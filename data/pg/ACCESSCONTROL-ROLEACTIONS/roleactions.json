@@ -27819,6 +27819,18 @@
       "tenantId": "pg"
     },
     {
+      "rolecode": "PTR_APPROVER",
+      "actionid": 10011,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "PTR_APPROVER",
+      "actionid": 10012,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
       "rolecode": "EMPLOYEE",
       "actionid": 2613,
       "actioncode": "",
