@@ -40078,12 +40078,6 @@
       "tenantId": "pg"
     },
     {
-      "rolecode": "EMPLOYEE",
-      "actionid": 4851,
-      "actioncode": "",
-      "tenantId": "pg"
-    },
-    {
       "rolecode": "SUPERUSER",
       "actionid": 4851,
       "actioncode": "",
