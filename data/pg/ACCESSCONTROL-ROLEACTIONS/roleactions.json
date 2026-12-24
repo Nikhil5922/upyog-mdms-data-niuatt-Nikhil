@@ -40076,6 +40076,36 @@
         "actionid": 4846,
         "actioncode": "",
         "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "TP_CEMP",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "TP_VERIFIER",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "TP_EXECUTION",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 4851,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }
